@@ -1,0 +1,1 @@
+{"features": ["Contract", "gender", "SeniorCitizen", "tenure", "MonthlyCharges", "InternetService", "OnlineSecurity", "TechSupport", "PaymentMethod", "PaperlessBilling"], "num_cols": ["SeniorCitizen", "tenure", "MonthlyCharges"], "cat_cols": ["Contract", "gender", "InternetService", "OnlineSecurity", "TechSupport", "PaymentMethod", "PaperlessBilling"]}
